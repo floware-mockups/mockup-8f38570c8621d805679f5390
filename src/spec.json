@@ -1,0 +1,388 @@
+{
+  "title": "Acquisto di immobili",
+  "description": "Percorso guidato per preparare e seguire l’acquisto di un immobile: attività, verifiche, decisioni e documenti da predisporre. I modelli sono tracce da controllare prima dell’uso.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "panoramica",
+      "title": "Panoramica del percorso",
+      "description": "Controlla le pratiche aperte, le prossime scadenze e i passaggi ancora da completare.",
+      "metrics": [
+        {
+          "label": "Pratiche in corso",
+          "value": "6"
+        },
+        {
+          "label": "Verifiche da fare",
+          "value": "8"
+        },
+        {
+          "label": "Scadenze nei prossimi 30 giorni",
+          "value": "3"
+        },
+        {
+          "label": "Pratiche pronte per la decisione",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Pratica",
+        "Immobile",
+        "Fase",
+        "Stato",
+        "Prossima scadenza",
+        "Referente"
+      ],
+      "rows": [
+        [
+          "ACQ-024",
+          "Edificio Lumo",
+          "Ricerca immobile",
+          "In corso",
+          "18/06/2026",
+          "Ufficio Vela"
+        ],
+        [
+          "ACQ-023",
+          "Area Nubi",
+          "Verifiche",
+          "Da verificare",
+          "20/06/2026",
+          "Ufficio Lumo"
+        ],
+        [
+          "ACQ-022",
+          "Casa Brina",
+          "Istruttoria",
+          "In corso",
+          "24/06/2026",
+          "Ufficio Vela"
+        ],
+        [
+          "ACQ-021",
+          "Terreno Sera",
+          "Decisione",
+          "Da completare",
+          "27/06/2026",
+          "Ufficio Nubi"
+        ],
+        [
+          "ACQ-020",
+          "Edificio Riva",
+          "Documenti",
+          "In corso",
+          "30/06/2026",
+          "Ufficio Lumo"
+        ],
+        [
+          "ACQ-019",
+          "Area Timo",
+          "Contratto",
+          "Da verificare",
+          "03/07/2026",
+          "Ufficio Vela"
+        ],
+        [
+          "ACQ-018",
+          "Casa Lume",
+          "Conclusione",
+          "Completata",
+          "10/06/2026",
+          "Ufficio Nubi"
+        ]
+      ],
+      "form": [
+        "Pratica",
+        "Immobile",
+        "Fase",
+        "Stato",
+        "Prossima scadenza",
+        "Referente"
+      ]
+    },
+    {
+      "id": "attivita",
+      "title": "Attività da svolgere",
+      "description": "Segui i passaggi nell’ordine. Registra chi se ne occupa e cosa manca per procedere.",
+      "metrics": [
+        {
+          "label": "Attività aperte",
+          "value": "12"
+        },
+        {
+          "label": "In ritardo",
+          "value": "2"
+        },
+        {
+          "label": "Da assegnare",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Pratica",
+        "Fase",
+        "Attività",
+        "Stato",
+        "Referente",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "ACQ-024",
+          "Interesse pubblico",
+          "Descrivere il bisogno e il vantaggio per la comunità",
+          "Da completare",
+          "Ufficio Vela",
+          "18/06/2026"
+        ],
+        [
+          "ACQ-024",
+          "Ricerca",
+          "Individuare l’immobile e raccogliere le prime informazioni",
+          "In corso",
+          "Ufficio Lumo",
+          "19/06/2026"
+        ],
+        [
+          "ACQ-023",
+          "Alternative",
+          "Confrontare le opzioni e annotare i contatti con la proprietà",
+          "Da fare",
+          "Ufficio Nubi",
+          "20/06/2026"
+        ],
+        [
+          "ACQ-023",
+          "Istruttoria",
+          "Raccogliere pareri tecnici, giuridici ed economici",
+          "In corso",
+          "Ufficio Vela",
+          "21/06/2026"
+        ],
+        [
+          "ACQ-022",
+          "Verifiche",
+          "Controllare i dati dell’immobile e richiedere una stima",
+          "Da verificare",
+          "Ufficio Lumo",
+          "24/06/2026"
+        ],
+        [
+          "ACQ-022",
+          "Decisione",
+          "Preparare gli atti per Consiglio e programmazione finanziaria",
+          "Da fare",
+          "Ufficio Nubi",
+          "25/06/2026"
+        ],
+        [
+          "ACQ-021",
+          "Contratto",
+          "Definire condizioni, spesa e passaggi per la stipula",
+          "Da completare",
+          "Ufficio Vela",
+          "27/06/2026"
+        ]
+      ],
+      "form": [
+        "Pratica",
+        "Fase",
+        "Attività",
+        "Stato",
+        "Referente",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "verifiche",
+      "title": "Verifiche e documenti",
+      "description": "Tieni traccia dei controlli sull’immobile e prepara le bozze dei documenti da rivedere prima dell’invio.",
+      "metrics": [
+        {
+          "label": "Controlli aperti",
+          "value": "8"
+        },
+        {
+          "label": "Bozze da rivedere",
+          "value": "3"
+        },
+        {
+          "label": "Controlli completati",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Pratica",
+        "Controllo o documento",
+        "Stato",
+        "Esito o nota",
+        "Referente",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "ACQ-023",
+          "Dati e intestazione dell’immobile",
+          "Da fare",
+          "Richiedere i documenti disponibili",
+          "Ufficio Nubi",
+          "20/06/2026"
+        ],
+        [
+          "ACQ-023",
+          "Verifica dei gravami e dei vincoli",
+          "In corso",
+          "Attendere riscontro della visura",
+          "Ufficio Lumo",
+          "21/06/2026"
+        ],
+        [
+          "ACQ-022",
+          "Stima del valore",
+          "Da verificare",
+          "Confrontare con i valori raccolti",
+          "Ufficio Vela",
+          "24/06/2026"
+        ],
+        [
+          "ACQ-022",
+          "Bozza della determinazione a contrattare",
+          "Da rivedere",
+          "Controllare oggetto, condizioni e copertura",
+          "Ufficio Nubi",
+          "25/06/2026"
+        ],
+        [
+          "ACQ-021",
+          "Copertura finanziaria",
+          "In corso",
+          "Confermare la disponibilità delle risorse",
+          "Ufficio Vela",
+          "26/06/2026"
+        ],
+        [
+          "ACQ-021",
+          "Bozza degli atti per la stipula",
+          "Da fare",
+          "Verificare forma e clausole con il referente competente",
+          "Ufficio Lumo",
+          "27/06/2026"
+        ],
+        [
+          "ACQ-020",
+          "Bozza modello per gli adempimenti immobiliari",
+          "Da rivedere",
+          "Verificare i dati prima della trasmissione agli uffici competenti",
+          "Ufficio Nubi",
+          "30/06/2026"
+        ]
+      ],
+      "form": [
+        "Pratica",
+        "Controllo o documento",
+        "Stato",
+        "Esito o nota",
+        "Referente",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "decisioni",
+      "title": "Decisioni e stipula",
+      "description": "Raccogli le decisioni, le condizioni concordate e i passaggi finali. Prima della firma, verifica gli atti con le figure competenti.",
+      "metrics": [
+        {
+          "label": "Decisioni da preparare",
+          "value": "2"
+        },
+        {
+          "label": "Atti in revisione",
+          "value": "3"
+        },
+        {
+          "label": "Stipule da programmare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Pratica",
+        "Passaggio",
+        "Stato",
+        "Responsabile",
+        "Data prevista",
+        "Nota"
+      ],
+      "rows": [
+        [
+          "ACQ-024",
+          "Definizione delle condizioni di acquisto",
+          "Da preparare",
+          "Ufficio Vela",
+          "02/07/2026",
+          "Raccogliere gli elementi per la proposta"
+        ],
+        [
+          "ACQ-023",
+          "Decisione del Consiglio",
+          "Da programmare",
+          "Ufficio Nubi",
+          "04/07/2026",
+          "Verificare il calendario degli atti"
+        ],
+        [
+          "ACQ-022",
+          "Programmazione finanziaria",
+          "In corso",
+          "Ufficio Lumo",
+          "05/07/2026",
+          "Confermare le risorse necessarie"
+        ],
+        [
+          "ACQ-021",
+          "Determinazione a contrattare",
+          "Da rivedere",
+          "Ufficio Vela",
+          "07/07/2026",
+          "Completare condizioni e motivazioni"
+        ],
+        [
+          "ACQ-020",
+          "Preparazione della stipula",
+          "In corso",
+          "Ufficio Nubi",
+          "09/07/2026",
+          "Concordare i passaggi e i documenti"
+        ],
+        [
+          "ACQ-019",
+          "Adempimenti successivi al contratto",
+          "Da fare",
+          "Ufficio Lumo",
+          "12/07/2026",
+          "Predisporre le bozze per gli uffici competenti"
+        ],
+        [
+          "ACQ-018",
+          "Chiusura della pratica",
+          "Completata",
+          "Ufficio Vela",
+          "10/06/2026",
+          "Documenti archiviati e controllati"
+        ]
+      ],
+      "form": [
+        "Pratica",
+        "Passaggio",
+        "Stato",
+        "Responsabile",
+        "Data prevista",
+        "Nota"
+      ]
+    }
+  ],
+  "layout": "pratica",
+  "theme": {
+    "palette": "bordeaux-oro",
+    "fonts": "classico"
+  }
+}
